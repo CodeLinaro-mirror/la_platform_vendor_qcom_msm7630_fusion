@@ -26,6 +26,12 @@ ifeq ($(QC_PROP),true)
     HAVE_ADRENO200_FIRMWARE := true
     BOARD_USES_QCOM_AUDIO_V2 := true
     BOARD_USE_QCOM_TESTONLY := true
+#
+# Defining FUSION_TARGET_PRODUCT adds the remoted interface
+# support for the applications to communicate with the
+# target identified
+#
+    FUSION_TARGET_PRODUCT := mdm9600_fusion
 
     ifneq ($(BUILD_TINY_ANDROID), true)
     BOARD_GPS_LIBRARIES := libloc
