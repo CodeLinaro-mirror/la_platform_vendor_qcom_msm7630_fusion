@@ -45,3 +45,8 @@ persist.cne.be.wlan.sqi.max=100
 #
 ro.use_data_netmgrd=true
 persist.data_netmgrd_nint=11
+
+#
+# system props for telephony modules
+#
+ro.config.lte=true
