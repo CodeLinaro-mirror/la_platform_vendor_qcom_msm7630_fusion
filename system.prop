@@ -50,3 +50,4 @@ persist.data_netmgrd_nint=11
 # system props for telephony modules
 #
 ro.config.lte=true
+ro.config.ehrpd=true
