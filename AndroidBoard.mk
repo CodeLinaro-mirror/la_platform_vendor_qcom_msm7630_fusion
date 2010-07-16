@@ -69,3 +69,9 @@ include $(BUILD_KEY_CHAR_MAP)
 include $(CLEAR_VARS)
 LOCAL_SRC_FILES := surf_keypad_numeric.kcm
 include $(BUILD_KEY_CHAR_MAP)
+
+file := $(TARGET_OUT)/etc/vold.fstab
+ALL_PREBUILT += $(file)
+$(file) : $(LOCAL_PATH)/vold.fstab | $(ACP)
+	$(transform-prebuilt-to-target)
+
