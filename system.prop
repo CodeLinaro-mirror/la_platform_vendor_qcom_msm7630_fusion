@@ -49,5 +49,9 @@ persist.data_netmgrd_nint=11
 #
 # system props for telephony modules
 #
+#device supports LTE
 ro.config.lte=true
+#device supports EHRPD
 ro.config.ehrpd=true
+#device supports simultaneous 1x voice + LTE
+ro.config.svlte1x=true
