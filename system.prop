@@ -55,3 +55,11 @@ ro.config.lte=true
 ro.config.ehrpd=true
 #device supports simultaneous 1x voice + LTE
 ro.config.svlte1x=true
+
+#
+# system props for the MM modules
+#
+media.stagefright.enable-player=true
+media.stagefright.enable-meta=false
+media.stagefright.enable-scan=false
+media.stagefright.enable-http=true
