@@ -13,3 +13,6 @@ include frameworks/base/data/sounds/OriginalAudio.mk
 PRODUCT_BRAND := qcom
 PRODUCT_NAME := msm7630_fusion
 PRODUCT_DEVICE := msm7630_fusion
+
+PRODUCT_PROPERTY_OVERRIDES := \
+    ro.opengles.version=131072
