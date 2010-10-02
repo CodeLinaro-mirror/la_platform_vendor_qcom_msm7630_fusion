@@ -42,7 +42,7 @@ persist.cne.be.do.sqi.max=100
 persist.cne.be.wlan.sqi.min=0
 persist.cne.be.wlan.sqi.max=100
 lpa.decode=true
-
+ro.hdmi.enable=true
 #
 # system prop for USB Hub
 #
