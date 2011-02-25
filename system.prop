@@ -74,3 +74,8 @@ media.stagefright.enable-http=true
 # system prop for opengles version
 #
 ro.opengles.version=131072
+
+#
+# system prop for Bluetooth FTP profile
+#
+ro.qualcomm.bluetooth.ftp=true
