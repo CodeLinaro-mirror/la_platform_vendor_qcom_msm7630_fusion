@@ -42,6 +42,11 @@ ro.hdmi.enable=true
 persist.sys.usbhubstate=true
 
 #
+# System prop to disable strict mode flash on display
+#
+persist.sys.strictmode.visual=false
+
+#
 # system prop for Disabling port-bridge app
 #
 ro.disable_port_bridge=true
