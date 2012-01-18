@@ -103,3 +103,8 @@ debug.camcorder.disablemeta=0
 # Turn off tiled rendering
 #
 debug.enabletr=false
+
+#
+# System prop for capping scroll velocity
+#
+ro.max.fling_velocity=4000
